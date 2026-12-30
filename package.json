@@ -1,9 +1,9 @@
 {
   "name": "@kcck/desk-pilot",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Strict background Windows desktop control for AI agents and DeepSeek Harness: one desk tool that never activates windows or moves the mouse.",
   "license": "MIT",
-  "author": "huzhao20060130-create",
+  "author": "kcck-tools",
   "type": "module",
   "main": "./adapters/dsh/index.js",
   "exports": {
@@ -45,11 +45,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/huzhao20060130-create/desk-pilot.git"
+    "url": "git+https://github.com/kcck-tools/desk-pilot.git"
   },
-  "homepage": "https://github.com/huzhao20060130-create/desk-pilot#readme",
+  "homepage": "https://github.com/kcck-tools/desk-pilot#readme",
   "bugs": {
-    "url": "https://github.com/huzhao20060130-create/desk-pilot/issues"
+    "url": "https://github.com/kcck-tools/desk-pilot/issues"
   },
   "scripts": {
     "test": "node --test tests/policy.test.mjs tests/plugin.test.mjs tests/engine-import.test.mjs tests/image-mapping.test.mjs tests/ocr.test.mjs",

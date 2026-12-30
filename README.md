@@ -38,7 +38,7 @@
 **方式 B：通用 skill / 命令行（任意 agent）**
 
 ```sh
-git clone https://github.com/huzhao20060130-create/desk-pilot
+git clone https://github.com/kcck-tools/desk-pilot
 cd desk-pilot
 npm install
 node skills/desk-pilot/dp.mjs '{"action":"list_windows","fields":"hwnd,title,foreground"}'
@@ -94,6 +94,6 @@ npm run smoke:hidden  # hidden-desktop end-to-end smoke test (compiles a WPF fix
 
 ## 来源与许可
 
-- 本项目 MIT 许可，© 2026 huzhao20060130-create（见 `LICENSE`）。
+- 本项目 MIT 许可，© 2026 kcck-tools（见 `LICENSE`）。
 - 依赖与上游：win-pilot 0.7.2（MIT，JeremyWangCY，npm 依赖，许可全文见 `LICENSES/win-pilot.LICENSE.txt`）；隐藏桌面 helper 基于 copylee711/dsh-computer-use（MIT，上游 `helper/Uia.cs` commit `8a6b0afa3f873555bfb0cd6a74cd17f0472ea09b`，本地补丁见 `helper/`，许可见 `helper/LICENSE-copylee.txt`）。
 - 完整归属见 [NOTICE.md](NOTICE.md)。

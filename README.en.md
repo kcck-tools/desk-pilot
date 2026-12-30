@@ -66,7 +66,7 @@ skill do not depend on DSH.
 ### B. Generic skill / CLI (any agent)
 
 ```sh
-git clone https://github.com/huzhao20060130-create/desk-pilot
+git clone https://github.com/kcck-tools/desk-pilot
 cd desk-pilot
 npm install
 node skills/desk-pilot/dp.mjs '{"action":"list_windows","fields":"hwnd,title,foreground"}'
@@ -143,7 +143,7 @@ npm run smoke:hidden  # hidden-desktop end-to-end smoke test (compiles a WPF fix
 
 ## Credits and license
 
-- MIT License © 2026 huzhao20060130-create (see [LICENSE](LICENSE)).
+- MIT License © 2026 kcck-tools (see [LICENSE](LICENSE)).
 - Engine: [win-pilot](https://github.com/JeremyWangCY/win-pilot) 0.7.2 by
   JeremyWangCY (MIT, `LICENSES/win-pilot.LICENSE.txt`), used as a library dependency.
 - Hidden-desktop helper: based on

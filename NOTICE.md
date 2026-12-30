@@ -1,6 +1,6 @@
 # Notices and third-party licenses
 
-desk-pilot is licensed under the MIT License (see `LICENSE`, © 2026 huzhao20060130-create).
+desk-pilot is licensed under the MIT License (see `LICENSE`, © 2026 kcck-tools).
 
 This project builds on the following third-party work. Their authors are listed
 separately and are not affiliated with desk-pilot.
