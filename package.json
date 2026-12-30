@@ -1,5 +1,5 @@
 {
-  "name": "desk-pilot",
+  "name": "@kcck/desk-pilot",
   "version": "0.1.0",
   "description": "Strict background Windows desktop control for AI agents and DeepSeek Harness: one desk tool that never activates windows or moves the mouse.",
   "license": "MIT",

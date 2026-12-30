@@ -5,7 +5,7 @@
 ## 怎么 import
 
 ```js
-import { executeDesk, closeRuntime } from 'desk-pilot/engine'
+import { executeDesk, closeRuntime } from '@kcck/desk-pilot/engine'
 
 const result = await executeDesk({
   action: 'list_windows',

@@ -31,8 +31,8 @@
 
 **方式 A：DeepSeek Harness 插件（可选适配）**
 
-- 在 DSH 中打开 **Plugins → Add plugin**，输入 `desk-pilot`（npm 包名）或本仓库的 GitHub 地址，然后重启 DSH。
-- 或命令行：`dsh plugin --profile desktop add desk-pilot`
+- 在 DSH 中打开 **Plugins → Add plugin**，输入 `@kcck/desk-pilot`（npm 包名）或本仓库的 GitHub 地址，然后重启 DSH。
+- 或命令行：`dsh plugin --profile desktop add @kcck/desk-pilot`
 - `win-pilot`（`^0.7.2`，MIT）会作为 npm 依赖自动安装。DSH 适配只在启用时提供 `desk` 工具；核心引擎与 skill 不依赖 DSH。
 
 **方式 B：通用 skill / 命令行（任意 agent）**

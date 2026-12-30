@@ -52,11 +52,11 @@ desktop build).
 
 ### A. DeepSeek Harness plugin (optional adapter)
 
-In DeepSeek Harness: **Plugins → Add plugin**, enter `desk-pilot` (npm package
+In DeepSeek Harness: **Plugins → Add plugin**, enter `@kcck/desk-pilot` (npm package
 name) or the GitHub repository URL, then restart DSH. Or from the CLI:
 
 ```sh
-dsh plugin --profile desktop add desk-pilot
+dsh plugin --profile desktop add @kcck/desk-pilot
 ```
 
 `win-pilot` (`^0.7.2`, MIT) is installed automatically as an npm dependency. The

@@ -1,4 +1,4 @@
 - insert:
     - id: desk-pilot
-      name: 'desk-pilot/dsh'
+      name: '@kcck/desk-pilot/dsh'
       config: {}
