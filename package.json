@@ -1,0 +1,67 @@
+{
+  "name": "desk-pilot",
+  "version": "0.1.0",
+  "description": "Strict background Windows desktop control for AI agents and DeepSeek Harness: one desk tool that never activates windows or moves the mouse.",
+  "license": "MIT",
+  "author": "huzhao20060130-create",
+  "type": "module",
+  "main": "./adapters/dsh/index.js",
+  "exports": {
+    ".": "./adapters/dsh/index.js",
+    "./dsh": "./adapters/dsh/index.js",
+    "./engine": "./src/engine.js",
+    "./dsh/locale/*.json": "./adapters/dsh/locale/*.json",
+    "./dsh/icon": "./adapters/dsh/icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "adapters",
+    "src",
+    "skills",
+    "helper",
+    "docs",
+    "LICENSES",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "desk-pilot",
+    "deepseek-harness",
+    "dsh-plugin",
+    "windows",
+    "desktop-automation",
+    "computer-use",
+    "ui-automation",
+    "accessibility",
+    "ocr",
+    "headless-browser",
+    "ai-agent"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huzhao20060130-create/desk-pilot.git"
+  },
+  "homepage": "https://github.com/huzhao20060130-create/desk-pilot#readme",
+  "bugs": {
+    "url": "https://github.com/huzhao20060130-create/desk-pilot/issues"
+  },
+  "scripts": {
+    "test": "node --test tests/policy.test.mjs tests/plugin.test.mjs tests/engine-import.test.mjs tests/image-mapping.test.mjs tests/ocr.test.mjs",
+    "smoke": "node tests/live.mjs",
+    "smoke:hidden": "node tests/hidden-smoke.mjs"
+  },
+  "dependencies": {
+    "win-pilot": "^0.7.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./adapters/dsh/cordis.patch.yml"
+    }
+  }
+}

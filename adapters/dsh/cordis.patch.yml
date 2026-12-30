@@ -1,0 +1,4 @@
+- insert:
+    - id: desk-pilot
+      name: 'desk-pilot/dsh'
+      config: {}

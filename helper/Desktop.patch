@@ -1,0 +1,21 @@
+diff --git a/helper/src/Desktop.cs b/helper/src/Desktop.cs
+index 5b722a3..87bd975 100644
+--- a/helper/src/Desktop.cs
++++ b/helper/src/Desktop.cs
+@@ -20,7 +20,15 @@ namespace DshComputerUse
+ {
+     internal static class HiddenDesktop
+     {
+-        const string Name = "DshComputerUseBackground";
++        // Each client process spawns its own helper instance.
++        // The client passes its isolated instance name through this environment
++        // variable; without it the upstream default keeps direct helper usage working.
++        static readonly string Name = ResolveName();
++        static string ResolveName()
++        {
++            string configured = Environment.GetEnvironmentVariable("DESK_PILOT_HIDDEN_DESKTOP");
++            return string.IsNullOrWhiteSpace(configured) ? "DshComputerUseBackground" : configured.Trim();
++        }
+         const uint GENERIC_ALL = 0x10000000;
+         const uint CREATE_UNICODE_ENVIRONMENT = 0x00000400;
+ 

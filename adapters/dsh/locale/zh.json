@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Desk Pilot 后台操控",
+    "description": "严格后台的 Windows 桌面操控：单个 desk 工具，不置前、不动鼠标；UIA 后台派发、WGC 按窗口截图、无头 Edge 浏览器。",
+    "detail": "docs/DETAIL.md"
+  }
+}

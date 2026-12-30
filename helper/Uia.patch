@@ -1,0 +1,24 @@
+diff --git a/helper/Uia.cs b/helper/Uia.cs
+index 6f2365b..cd80526 100644
+--- a/helper/Uia.cs
++++ b/helper/Uia.cs
+@@ -376,7 +376,8 @@ namespace DshComputerUse
+                         var runtimeId = el.GetCachedPropertyValue(AutomationElement.RuntimeIdProperty, true) as int[];
+                         if (runtimeId != null && runtimeId.Length > 0) d["runtimeId"] = String.Join(",", runtimeId);
+                         d["focusable"] = (bool)el.GetCachedPropertyValue(AutomationElement.IsKeyboardFocusableProperty);
+-                        object value = el.GetCachedPropertyValue(ValuePattern.ValueProperty, true);
++                        object value = null;
++                        try { value = el.GetCachedPropertyValue(ValuePattern.ValueProperty, true); } catch (Exception) { }
+                         if (isPwd) d["value"] = "[password]";
+                         else if (value is string && ((string)value).Length > 0) { var v = (string)value; d["value"] = v.Length > 120 ? v.Substring(0, 120) + "…" : v; }
+                         object toggle = el.GetCachedPropertyValue(TogglePattern.ToggleStateProperty, true);
+@@ -1381,7 +1382,8 @@ namespace DshComputerUse
+                 var runtimeId = el.GetCachedPropertyValue(AutomationElement.RuntimeIdProperty, true) as int[];
+                 if (runtimeId != null && runtimeId.Length > 0) d["runtimeId"] = String.Join(",", runtimeId);
+                 d["focusable"] = (bool)el.GetCachedPropertyValue(AutomationElement.IsKeyboardFocusableProperty);
+-                object value = el.GetCachedPropertyValue(ValuePattern.ValueProperty, true);
++                object value = null;
++                try { value = el.GetCachedPropertyValue(ValuePattern.ValueProperty, true); } catch (Exception) { }
+                 if (isPwd) { d["value"] = "[password]"; }
+                 else if (value is string && ((string)value).Length > 0) { var v = (string)value; d["value"] = v.Length > 120 ? v.Substring(0, 120) + "…" : v; }
+                 object toggle = el.GetCachedPropertyValue(TogglePattern.ToggleStateProperty, true);

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Desk Pilot",
+    "description": "Strict background Windows desktop control: one desk tool that never activates windows or moves the mouse. UI Automation dispatch, per-window WGC screenshots, and headless Edge.",
+    "detail": "docs/DETAIL.md"
+  }
+}
